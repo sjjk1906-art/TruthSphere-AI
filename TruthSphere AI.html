@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- saved from url=(0081)file:///C:/Users/Siddhi/OneDrive/Documents/Fack_news_detector/Frontend/Index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthSphere AI</title>
+
+    <link rel="stylesheet" href="./TruthSphere AI_files/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <h1>🛡 TruthSphere AI</h1>
+        <p>Google for Fact Verification</p>
+    </header>
+
+    <main class="main-card">
+
+        <h2>Verify News or Claims</h2>
+
+        <textarea id="newsInput" placeholder="Paste any news article, WhatsApp forward, claim or headline here..."></textarea>
+
+        <div class="button-group">
+
+            <button id="verifyBtn">🔍 Verify Claim</button>
+
+            <button id="clearBtn">
+                🗑 Clear
+            </button>
+
+        </div>
+
+    </main>
+
+    <section id="resultCard" class="result-card" style="display: block;">
+
+        <h2>Verification Result</h2>
+
+        <div class="score-box">
+
+            <h3>Truth Score</h3>
+
+            <div id="score">undefined%</div>
+
+        </div>
+
+        <div class="progress">
+
+            <div id="progressFill">undefined%</div>
+
+        </div>
+
+        <h3 id="prediction" style="color: rgb(0, 200, 83);">🟢 Likely Authentic</h3>
+
+        <div class="analysis">
+
+            <h3>🤖 AI Analysis</h3>
+
+            <ul id="analysisList">
+            <li><strong>🤖 AI Confidence:</strong> 50.0%</li>
+            <li><strong>📊 Truth Score:</strong> undefined%</li>
+        <hr><h3>🌍 Evidence Status</h3>
+                <li>❌ No trusted evidence found.</li>
+            <hr><h3>🧠 AI Explanation</h3><li>No explanation available.</li><hr><h3>🔍 Google Fact Check</h3>
+                <div style="
+                    background:#fff3cd;
+                    padding:15px;
+                    border-left:5px solid orange;
+                    border-radius:10px;
+                ">
+                    ⚠ No verified Google Fact Check found for this claim.
+                </div>
+            </ul>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="./TruthSphere AI_files/script.js"></script>
+
+
+</body></html>
